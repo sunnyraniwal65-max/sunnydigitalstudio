@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunny Digital Studio Admin</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  background: #10152b;
+  color: white;
+}
+h1 { color: #a78bfa; }
+.card {
+  background: #202944;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+table { width: 100%; border-collapse: collapse; }
+th, td {
+  padding: 13px;
+  border-bottom: 1px solid #46516c;
+  text-align: left;
+}
+button {
+  background: #7655e8;
+  color: white;
+  border: 0;
+  padding: 9px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.status { color: #facc15; }
+@media(max-width:600px) {
+  body { padding: 12px; }
+  .card { overflow-x: auto; }
+  table { min-width: 430px; }
+}
+</style>
+</head>
+<body>
+
+<h1>Sunny Digital Studio</h1>
+<p>Admin Dashboard</p>
+
+<div class="card">
+  <h2>Demo Orders</h2>
+  <p>Total Demo Orders: <b id="total">2</b></p>
+</div>
+
+<div class="card">
+  <h2>Orders List</h2>
+  <table>
+    <tr>
+      <th>Service</th>
+      <th>Plan</th>
+      <th>Status</th>
+      <th>Action</th>
+    </tr>
+    <tr>
+      <td>Website Design</td>
+      <td>Basic</td>
+      <td class="status" id="status1">Pending</td>
+      <td><button onclick="complete(1)">Complete</button></td>
+    </tr>
+    <tr>
+      <td>Logo Design</td>
+      <td>Premium</td>
+      <td class="status" id="status2">Pending</td>
+      <td><button onclick="complete(2)">Complete</button></td>
+    </tr>
+  </table>
+  <p>ये केवल अभ्यास के लिए Demo Orders हैं।</p>
+</div>
+
+<button onclick="location.href='index.html'">
+  Back to Website
+</button>
+
+<script>
+function complete(id) {
+  document.getElementById("status" + id).textContent = "Completed";
+}
+</script>
+
+</body>
+</html>
