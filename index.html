@@ -2,159 +2,142 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SR DIGITAL STUDIO | Sunny Raniwal</title>
-<meta name="description" content="SR Digital Studio - Web Development, AI Solutions and Creative Digital Services by Sunny Raniwal.">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-font-family:Arial,sans-serif;background:#080808;color:#fff;
-overflow-x:hidden
-}
-:root{--gold:#d4af37;--light:#ffe69a}
-header{
-position:sticky;top:0;z-index:10;background:#080808ee;
-border-bottom:1px solid #d4af3744;padding:18px 7%;
-display:flex;justify-content:space-between;align-items:center;
-}
-.logo{font-size:25px;font-weight:900;color:var(--gold)}
-nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
-nav a:hover{color:var(--gold)}
-.hero{
-min-height:85vh;display:flex;align-items:center;
-justify-content:space-between;gap:40px;padding:70px 9%;
-background:radial-gradient(ellipse at 80% 50%,#49340c55,transparent 55%);
-}
-.hero h1{font-size:clamp(42px,7vw,78px);line-height:1.08}
-.gold{color:var(--gold)}
-.hero p{color:#bbb;line-height:1.8;margin:22px 0}
-.btn{
-display:inline-block;padding:14px 25px;border-radius:8px;
-background:linear-gradient(135deg,#fff0a6,#b58a20,#f5d76e);
-color:#111;text-decoration:none;font-weight:bold;margin:5px;
-}
-.logo3d{
-width:260px;height:260px;border:3px solid var(--gold);
-border-radius:35px;display:grid;place-items:center;
-font-size:100px;font-weight:900;color:var(--gold);
-background:linear-gradient(145deg,#242424,#080808);
-box-shadow:12px 12px 35px #000,-2px -2px 15px #d4af3733;
-transform:rotateY(-12deg) rotateX(8deg);
-}
-section{padding:75px 9%}
-.heading{text-align:center;font-size:36px;margin-bottom:38px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{
-padding:28px;background:linear-gradient(145deg,#1b1b1b,#101010);
-border:1px solid #d4af3744;border-radius:15px;
-box-shadow:8px 8px 20px #000;transition:.3s;
-}
-.card:hover{transform:translateY(-8px);border-color:var(--gold)}
-.card h3{color:var(--gold);margin-bottom:12px}
-.card p{color:#aaa;line-height:1.7}
-.about{text-align:center;max-width:750px;margin:auto;line-height:1.9;color:#bbb}
-form{max-width:600px;margin:auto;display:grid;gap:15px}
-input,select,textarea{
-width:100%;padding:15px;background:#171717;
-border:1px solid #555;border-radius:8px;color:white;
-}
-footer{text-align:center;padding:30px;border-top:1px solid #333;color:#999}
-footer span{color:var(--gold)}
-@media(max-width:700px){
-header{flex-direction:column;gap:15px}
-nav a{margin:7px;font-size:12px}
-.hero{flex-direction:column;text-align:center}
-.logo3d{width:190px;height:190px;font-size:75px}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SR Digital Studio - Website Development, AI Agents, Branding and Digital Services.">
+  <title>SR DIGITAL STUDIO | Digital Excellence</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-<div class="logo">SR DIGITAL STUDIO</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#portfolio">Portfolio</a>
-<a href="#contact">Contact</a>
-</nav>
+  <div class="container navbar">
+    <a href="#home" class="logo">SR DIGITAL STUDIO</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
 </header>
 
 <main>
-<div class="hero" id="home">
-<div>
-<p class="gold">WELCOME TO MY DIGITAL WORLD</p>
-<h1>YOUR VISION,<br><span class="gold">OUR DIGITAL</span><br>CREATION.</h1>
-<p>Hi, I'm Sunny Raniwal. Founder & Web Developer.<br>
-We create modern websites, AI solutions and creative designs.</p>
-<a class="btn" href="#services">Explore Services</a>
-<a class="btn" href="#contact">Start a Project</a>
-</div>
-<div class="logo3d">SR</div>
-</div>
+  <section class="hero container" id="home">
+    <div class="hero-content">
+      <p class="gold">WELCOME TO SR DIGITAL STUDIO</p>
+      <h1>Your Vision,<br><span class="gold">Our Digital Creation.</span></h1>
+      <p>We create premium websites, AI solutions, creative designs and digital experiences to help your business grow.</p>
+      <a href="#contact" class="btn">Start Your Project</a>
+    </div>
+    <div class="hero-logo">SR</div>
+  </section>
 
-<section id="about">
-<h2 class="heading">ABOUT <span class="gold">ME</span></h2>
-<div class="about">
-<h3 class="gold">SUNNY RANIWAL</h3>
-<p>Founder & Web Developer at SR Digital Studio.</p>
-<p>I help businesses build their digital identity through
-creative websites, modern technology and digital solutions.</p>
-</div>
-</section>
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About <span class="gold">Us</span></h2>
+      <div class="about">
+        <p>Welcome to SR DIGITAL STUDIO. We believe every idea deserves a powerful digital identity. Our mission is to turn your vision into creative digital solutions through modern technology and design.</p>
+        <br>
+        <p><strong class="gold">Founder: Sunny Raniwal</strong></p>
+        <p>Your Vision, Our Digital Creation.</p>
+      </div>
+    </div>
+  </section>
 
-<section id="services">
-<h2 class="heading">OUR <span class="gold">SERVICES</span></h2>
-<div class="cards">
-<div class="card"><h3>🌐 Website Development</h3><p>Modern, responsive and professional websites.</p></div>
-<div class="card"><h3>🤖 AI Agent Development</h3><p>Smart AI solutions for businesses.</p></div>
-<div class="card"><h3>🎨 Logo Designing</h3><p>Creative brand identity and logo designs.</p></div>
-<div class="card"><h3>▶️ YouTube Thumbnail</h3><p>Eye-catching video thumbnails.</p></div>
-<div class="card"><h3>🎬 Video Editing</h3><p>Professional video editing services.</p></div>
-<div class="card"><h3>📸 Photo Editing</h3><p>Creative photo editing and enhancement.</p></div>
-<div class="card"><h3>📱 Social Media Management</h3><p>Content and social media solutions.</p></div>
-<div class="card"><h3>🛒 E-commerce Website</h3><p>Online store design and development.</p></div>
-</div>
-</section>
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section-title">Our <span class="gold">Services</span></h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Website Development</h3>
+          <p>Modern, responsive and professional websites for your business.</p>
+        </article>
+        <article class="card">
+          <h3>AI Agent Development</h3>
+          <p>Smart AI assistants and automation solutions for your workflow.</p>
+        </article>
+        <article class="card">
+          <h3>Logo Designing</h3>
+          <p>Creative brand identities that make your business memorable.</p>
+        </article>
+        <article class="card">
+          <h3>YouTube Thumbnail</h3>
+          <p>Eye-catching thumbnails for your videos and channels.</p>
+        </article>
+        <article class="card">
+          <h3>Video Editing</h3>
+          <p>Engaging video edits for social media and digital platforms.</p>
+        </article>
+        <article class="card">
+          <h3>Photo Editing</h3>
+          <p>Professional photo editing and creative visual designs.</p>
+        </article>
+        <article class="card">
+          <h3>Social Media Management</h3>
+          <p>Creative content and social media management solutions.</p>
+        </article>
+        <article class="card">
+          <h3>E-commerce Website</h3>
+          <p>Online store designs to present and sell your products.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<section id="portfolio">
-<h2 class="heading">MY <span class="gold">PORTFOLIO</span></h2>
-<div class="cards">
-<div class="card"><h3>Website Projects</h3><p>Professional website development projects.</p></div>
-<div class="card"><h3>Creative Designs</h3><p>Logos, thumbnails and graphic designs.</p></div>
-<div class="card"><h3>AI Projects</h3><p>Modern AI tools and automation projects.</p></div>
-</div>
-</section>
+  <section class="section" id="portfolio">
+    <div class="container">
+      <h2 class="section-title">Our <span class="gold">Portfolio</span></h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Website Projects</h3>
+          <p>Explore our website design and development work.</p>
+        </article>
+        <article class="card">
+          <h3>Creative Designs</h3>
+          <p>Explore our branding, thumbnails and graphic designs.</p>
+        </article>
+        <article class="card">
+          <h3>AI Projects</h3>
+          <p>Discover our ideas for smart AI-powered solutions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<section id="contact">
-<h2 class="heading">START YOUR <span class="gold">PROJECT</span></h2>
-<form action="https://formsubmit.co/your-email@example.com" method="POST">
-<input type="text" name="name" placeholder="Your Name" required>
-<input type="tel" name="phone" placeholder="Mobile Number" required>
-<input type="email" name="email" placeholder="Email Address">
-<select name="service" required>
-<option value="">Select Your Service</option>
-<option>Website Development</option>
-<option>AI Agent Development</option>
-<option>Logo Designing</option>
-<option>YouTube Thumbnail</option>
-<option>Video Editing</option>
-<option>Photo Editing</option>
-<option>Social Media Management</option>
-<option>E-commerce Website</option>
-</select>
-<textarea name="details" rows="5" placeholder="Tell us about your project"></textarea>
-<button class="btn" type="submit">SUBMIT PROJECT</button>
-</form>
-</section>
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Start Your <span class="gold">Project</span></h2>
+      <form class="contact-form" id="orderForm">
+        <input type="text" name="name" placeholder="Your Full Name" required>
+        <input type="email" name="email" placeholder="Your Email Address" required>
+        <input type="tel" name="phone" placeholder="Your WhatsApp Number">
+        <select name="service" required>
+          <option value="">Select a Service</option>
+          <option>Website Development</option>
+          <option>AI Agent Development</option>
+          <option>Logo Designing</option>
+          <option>YouTube Thumbnail</option>
+          <option>Video Editing</option>
+          <option>Photo Editing</option>
+          <option>Social Media Management</option>
+          <option>E-commerce Website</option>
+        </select>
+        <textarea name="message" rows="5" placeholder="Tell us about your project"></textarea>
+        <button type="submit" class="btn">Submit Project Request</button>
+      </form>
+    </div>
+  </section>
 </main>
 
 <footer>
-<p>© 2026 <span>SR DIGITAL STUDIO</span> | Founded by Sunny Raniwal</p>
-<p>Your Vision, Our Digital Creation.</p>
+  <p><span>SR DIGITAL STUDIO</span></p>
+  <p>Your Vision, Our Digital Creation.</p>
+  <p>Founder: Sunny Raniwal</p>
+  <p>© <span id="currentYear"></span> SR DIGITAL STUDIO. All Rights Reserved.</p>
 </footer>
+
+<script src="script.js"></script>
 </body>
 </html>
