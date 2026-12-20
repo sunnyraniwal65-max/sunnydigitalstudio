@@ -1,119 +1,160 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sunny Digital Studio</title>
-<link rel="stylesheet" href="style.css">
+<title>SR DIGITAL STUDIO | Sunny Raniwal</title>
+<meta name="description" content="SR Digital Studio - Web Development, AI Solutions and Creative Digital Services by Sunny Raniwal.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,sans-serif;background:#080808;color:#fff;
+overflow-x:hidden
+}
+:root{--gold:#d4af37;--light:#ffe69a}
+header{
+position:sticky;top:0;z-index:10;background:#080808ee;
+border-bottom:1px solid #d4af3744;padding:18px 7%;
+display:flex;justify-content:space-between;align-items:center;
+}
+.logo{font-size:25px;font-weight:900;color:var(--gold)}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:var(--gold)}
+.hero{
+min-height:85vh;display:flex;align-items:center;
+justify-content:space-between;gap:40px;padding:70px 9%;
+background:radial-gradient(ellipse at 80% 50%,#49340c55,transparent 55%);
+}
+.hero h1{font-size:clamp(42px,7vw,78px);line-height:1.08}
+.gold{color:var(--gold)}
+.hero p{color:#bbb;line-height:1.8;margin:22px 0}
+.btn{
+display:inline-block;padding:14px 25px;border-radius:8px;
+background:linear-gradient(135deg,#fff0a6,#b58a20,#f5d76e);
+color:#111;text-decoration:none;font-weight:bold;margin:5px;
+}
+.logo3d{
+width:260px;height:260px;border:3px solid var(--gold);
+border-radius:35px;display:grid;place-items:center;
+font-size:100px;font-weight:900;color:var(--gold);
+background:linear-gradient(145deg,#242424,#080808);
+box-shadow:12px 12px 35px #000,-2px -2px 15px #d4af3733;
+transform:rotateY(-12deg) rotateX(8deg);
+}
+section{padding:75px 9%}
+.heading{text-align:center;font-size:36px;margin-bottom:38px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{
+padding:28px;background:linear-gradient(145deg,#1b1b1b,#101010);
+border:1px solid #d4af3744;border-radius:15px;
+box-shadow:8px 8px 20px #000;transition:.3s;
+}
+.card:hover{transform:translateY(-8px);border-color:var(--gold)}
+.card h3{color:var(--gold);margin-bottom:12px}
+.card p{color:#aaa;line-height:1.7}
+.about{text-align:center;max-width:750px;margin:auto;line-height:1.9;color:#bbb}
+form{max-width:600px;margin:auto;display:grid;gap:15px}
+input,select,textarea{
+width:100%;padding:15px;background:#171717;
+border:1px solid #555;border-radius:8px;color:white;
+}
+footer{text-align:center;padding:30px;border-top:1px solid #333;color:#999}
+footer span{color:var(--gold)}
+@media(max-width:700px){
+header{flex-direction:column;gap:15px}
+nav a{margin:7px;font-size:12px}
+.hero{flex-direction:column;text-align:center}
+.logo3d{width:190px;height:190px;font-size:75px}
+}
+</style>
 </head>
 <body>
 
 <header>
-  <h2>✦ SUNNY DIGITAL STUDIO</h2>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#services">Services</a>
-    <a href="#work">Portfolio</a>
-    <a href="#reviews">Reviews</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<div class="logo">SR DIGITAL STUDIO</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
-<section class="hero"
-<img src="sunny.jpg" alt="Sunny ki photo" class="profile-photo">
-  <p class="tag">CREATIVE DIGITAL STUDIO</p>
-  <h1>Ideas Into <span>Digital Reality.</span></h1>
-  <p>Website Design • Video Editing • Photo Editing • Logo Design</p>
-  <a class="btn" href="#work">Explore My Work ↗</a>
+<main>
+<div class="hero" id="home">
+<div>
+<p class="gold">WELCOME TO MY DIGITAL WORLD</p>
+<h1>YOUR VISION,<br><span class="gold">OUR DIGITAL</span><br>CREATION.</h1>
+<p>Hi, I'm Sunny Raniwal. Founder & Web Developer.<br>
+We create modern websites, AI solutions and creative designs.</p>
+<a class="btn" href="#services">Explore Services</a>
+<a class="btn" href="#contact">Start a Project</a>
+</div>
+<div class="logo3d">SR</div>
+</div>
+
+<section id="about">
+<h2 class="heading">ABOUT <span class="gold">ME</span></h2>
+<div class="about">
+<h3 class="gold">SUNNY RANIWAL</h3>
+<p>Founder & Web Developer at SR Digital Studio.</p>
+<p>I help businesses build their digital identity through
+creative websites, modern technology and digital solutions.</p>
+</div>
 </section>
 
 <section id="services">
-  <h2>My Services</h2>
-  <div class="grid">
-    <article><h3>🌐 Website Design</h3><p>Modern and responsive websites.</p></article>
-    <article><h3>▶ YouTube Thumbnail</h3><p>Creative video thumbnail designs.</p></article>
-    <article><h3>✦ Logo Designing</h3><p>Unique logo concepts for brands.</p></article>
-    <article><h3>🎬 Video Editing</h3><p>Creative video editing.</p></article>
-    <article><h3>📸 Photo Editing</h3><p>Creative photo and poster editing.</p></article>
-    <article><h3>📱 Social Media Design</h3><p>Posts, stories and promotional graphics.</p></article>
-  </div>
+<h2 class="heading">OUR <span class="gold">SERVICES</span></h2>
+<div class="cards">
+<div class="card"><h3>🌐 Website Development</h3><p>Modern, responsive and professional websites.</p></div>
+<div class="card"><h3>🤖 AI Agent Development</h3><p>Smart AI solutions for businesses.</p></div>
+<div class="card"><h3>🎨 Logo Designing</h3><p>Creative brand identity and logo designs.</p></div>
+<div class="card"><h3>▶️ YouTube Thumbnail</h3><p>Eye-catching video thumbnails.</p></div>
+<div class="card"><h3>🎬 Video Editing</h3><p>Professional video editing services.</p></div>
+<div class="card"><h3>📸 Photo Editing</h3><p>Creative photo editing and enhancement.</p></div>
+<div class="card"><h3>📱 Social Media Management</h3><p>Content and social media solutions.</p></div>
+<div class="card"><h3>🛒 E-commerce Website</h3><p>Online store design and development.</p></div>
+</div>
 </section>
 
-<section id="work">
-  <h2>My Real Projects</h2>
-  <div class="grid">
-    <article>
-      <h3>Desi Munde Website</h3>
-      <p>Website project</p>
-      <a class="btn" href="https://desimundevlogs.netlify.app/" target="_blank">Visit Website ↗</a>
-    </article>
-    <article>
-      <h3>ABHI Website</h3>
-      <p>Personal website project</p>
-      <a class="btn" href="https://abhikarauli.netlify.app/" target="_blank">Visit Website ↗</a>
-    </article>
-    <article>
-      <h3>Desi Munde Vlogs</h3>
-      <p>YouTube Channel</p>
-      <a class="btn" href="https://www.youtube.com/channel/UCUy1gUYRy01drLqHKaUPHwA" target="_blank">Watch Channel ↗</a>
-    </article>
-  </div>
-</section>
-
-<section id="showcase">
-  <h2>Design Showcase</h2>
-  <div class="grid">
-    <article class="sample">
-      <div class="sample-thumb">▶<br><strong>VLOG TIME!</strong></div>
-      <h3>YouTube Thumbnail Concept</h3>
-      <p>Sample design created for this portfolio.</p>
-    </article>
-    <article class="sample">
-      <div class="sample-logo">S✦<br><small>SUNNY CREATIVE</small></div>
-      <h3>Logo Design Concept</h3>
-      <p>Original sample concept, not a client commission.</p>
-    </article>
-    <article class="sample">
-      <div class="sample-social">CREATE<br>YOUR STORY ✦</div>
-      <h3>Social Media Post</h3>
-      <p>Sample promotional graphic concept.</p>
-    </article>
-  </div>
-</section>
-
-<section id="reviews">
-  <h2>Customer Reviews</h2>
-  <p class="notice">These are sample cards, not real customer testimonials.</p>
-  <div class="grid">
-    <article><h3>Sample Review 01</h3><p>★★★★★</p><p>Example review card — replace with genuine customer feedback.</p></article>
-    <article><h3>Sample Review 02</h3><p>★★★★★</p><p>Example review card — replace with genuine customer feedback.</p></article>
-    <article><h3>Sample Review 03</h3><p>★★★★★</p><p>Example review card — replace with genuine customer feedback.</p></article>
-  </div>
-  <div class="review-form">
-    <h3>Write a Review</h3>
-    <p>Customer feedback form preview. It does not send or publish reviews yet.</p>
-    <input id="reviewName" placeholder="Your name">
-    <textarea id="reviewText" placeholder="Write your genuine experience"></textarea>
-    <button class="btn" onclick="previewReview()">Preview Review</button>
-    <p id="reviewMessage"></p>
-  </div>
+<section id="portfolio">
+<h2 class="heading">MY <span class="gold">PORTFOLIO</span></h2>
+<div class="cards">
+<div class="card"><h3>Website Projects</h3><p>Professional website development projects.</p></div>
+<div class="card"><h3>Creative Designs</h3><p>Logos, thumbnails and graphic designs.</p></div>
+<div class="card"><h3>AI Projects</h3><p>Modern AI tools and automation projects.</p></div>
+</div>
 </section>
 
 <section id="contact">
-<a class="btn" href="https://wa.me/917742163642" target="_blank">
-  Contact Me on WhatsApp ↗
-</a>
-  <h2>Let's Create Something Great!</h2>
-  <p>Explore my projects and services above.</p>
-  <a class="btn" href="#work">View Portfolio ↗</a>
+<h2 class="heading">START YOUR <span class="gold">PROJECT</span></h2>
+<form action="https://formsubmit.co/your-email@example.com" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="tel" name="phone" placeholder="Mobile Number" required>
+<input type="email" name="email" placeholder="Email Address">
+<select name="service" required>
+<option value="">Select Your Service</option>
+<option>Website Development</option>
+<option>AI Agent Development</option>
+<option>Logo Designing</option>
+<option>YouTube Thumbnail</option>
+<option>Video Editing</option>
+<option>Photo Editing</option>
+<option>Social Media Management</option>
+<option>E-commerce Website</option>
+</select>
+<textarea name="details" rows="5" placeholder="Tell us about your project"></textarea>
+<button class="btn" type="submit">SUBMIT PROJECT</button>
+</form>
 </section>
+</main>
 
 <footer>
-  <h3>✦ SUNNY DIGITAL STUDIO</h3>
-  <p>Designed with creativity and care.</p>
-  <p>© <span id="year"></span> Sunny Digital Studio</p>
+<p>© 2026 <span>SR DIGITAL STUDIO</span> | Founded by Sunny Raniwal</p>
+<p>Your Vision, Our Digital Creation.</p>
 </footer>
-
-<script src="script.js"></script>
 </body>
 </html>
